@@ -12,7 +12,7 @@ css/style.css
 js/script.js
 images/
 
-CARA MENAMBAHKAN FOTO SENDIRI:
+CARA MENAMBAHKAN FOTO:
 - Masukkan foto ke folder images.
 - Nama foto yang digunakan:
   desa.jpg
@@ -21,5 +21,3 @@ CARA MENAMBAHKAN FOTO SENDIRI:
   jalan.jpg
   padi.jpg
   kegiatan.jpg
-- Jika belum ada foto, website tetap menampilkan foto contoh dari internet.
-- Untuk GitHub Pages, sebaiknya gunakan foto dokumentasi Desa Serindang sendiri.
